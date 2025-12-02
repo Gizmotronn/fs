@@ -1,65 +1,63 @@
-import Image from "next/image";
+"use client"
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-blue-50 flex flex-col items-center justify-center px-4 py-12">
+      <div className="text-center max-w-2xl mx-auto flex-grow flex flex-col justify-center">
+        <h1 className="text-5xl md:text-7xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#268BCC] to-[#E60005] mb-6">
+          Under Construction
+        </h1>
+        <p className="text-xl md:text-2xl text-gray-600 mb-12">
+          We're building something amazing.
+        </p>
+        <a
+          href="https://starsailors.space"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block px-8 py-4 bg-gradient-to-r from-[#268BCC] to-[#E60005] text-white font-semibold text-lg rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition duration-300 mb-16"
+        >
+          Play Star Sailors
+        </a>
+
+        {/* Powered By Section */}
+        <div className="mt-8">
+          <p className="text-sm font-semibold text-gray-500 tracking-widest mb-6">
+            POWERED BY
           </p>
+          <div className="flex items-center justify-center gap-12 mb-12">
+            {/* Swiss Logo with embossed effect */}
+            <div className="relative">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Swiss_new.svg/2560px-Swiss_new.svg.png"
+                alt="Swiss"
+                className="h-12 md:h-16 w-auto opacity-90 filter drop-shadow-[2px_2px_4px_rgba(0,0,0,0.15)] brightness-95"
+                style={{
+                  filter: 'drop-shadow(2px 2px 3px rgba(0,0,0,0.2)) drop-shadow(-1px -1px 2px rgba(255,255,255,0.8))'
+                }}
+              />
+            </div>
+            
+            {/* Star Alliance Logo with embossed effect */}
+            <div className="relative">
+              <img
+                src="https://logos-world.net/wp-content/uploads/2023/01/Star-Alliance-Logo.png"
+                alt="Star Alliance"
+                className="h-12 md:h-16 w-auto opacity-90 filter drop-shadow-[2px_2px_4px_rgba(0,0,0,0.15)] brightness-95"
+                style={{
+                  filter: 'drop-shadow(2px 2px 3px rgba(0,0,0,0.2)) drop-shadow(-1px -1px 2px rgba(255,255,255,0.8))'
+                }}
+              />
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+      </div>
+
+      {/* Footer */}
+      <footer className="w-full text-center py-6">
+        <p className="text-lg md:text-xl font-light text-gray-600 tracking-wide">
+          Together. Better. Connected.
+        </p>
+      </footer>
+    </main>
+  )
 }

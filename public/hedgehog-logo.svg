@@ -1,0 +1,57 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- BACK SPIKES - Large curved spines radiating upward and back -->
+  <g id="spikes">
+    <path d="M 70 160 Q 50 120 40 50" stroke="#2c3e50" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M 95 155 Q 75 100 65 20" stroke="#34495e" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 120 150 Q 110 85 105 10" stroke="#2c3e50" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 145 148 Q 145 80 150 15" stroke="#34495e" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 170 150 Q 180 85 190 20" stroke="#2c3e50" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 195 155 Q 220 100 235 25" stroke="#34495e" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 220 160 Q 245 120 260 55" stroke="#2c3e50" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- BACK BODY - Large rounded brown shape -->
+  <ellipse cx="145" cy="160" rx="85" ry="65" fill="#6b5344" stroke="#1a1a1a" stroke-width="4"/>
+
+  <!-- SPINE DETAIL MARKS - Mauve/rose colored -->
+  <g id="spine-marks">
+    <ellipse cx="110" cy="140" rx="9" ry="16" fill="#a89080"/>
+    <ellipse cx="135" cy="130" rx="10" ry="18" fill="#b8a898"/>
+    <ellipse cx="160" cy="125" rx="10" ry="18" fill="#a89080"/>
+    <ellipse cx="185" cy="135" rx="9" ry="16" fill="#b8a898"/>
+  </g>
+
+  <!-- BRAND COLOR ACCENT SPINES -->
+  <path d="M 115 158 Q 95 110 85 35" stroke="#E60005" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M 175 156 Q 185 95 200 25" stroke="#268BCC" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- HEAD/FACE - Cream colored, profile facing right -->
+  <ellipse cx="280" cy="150" rx="65" ry="70" fill="#f5e6d3" stroke="#1a1a1a" stroke-width="4"/>
+
+  <!-- SNOUT -->
+  <ellipse cx="335" cy="160" rx="32" ry="40" fill="#fdf2e8" stroke="#1a1a1a" stroke-width="4"/>
+
+  <!-- NOSE -->
+  <ellipse cx="360" cy="158" rx="7" ry="9" fill="#1a1a1a"/>
+
+  <!-- EYE -->
+  <circle cx="265" cy="125" r="9" fill="#1a1a1a"/>
+  <circle cx="268" cy="122" r="3" fill="#ffffff"/>
+
+  <!-- EAR -->
+  <ellipse cx="250" cy="85" rx="22" ry="32" fill="#6b5344" stroke="#1a1a1a" stroke-width="4"/>
+  <ellipse cx="252" cy="88" rx="12" ry="20" fill="#f5e6d3"/>
+
+  <!-- FRONT LEFT LEG -->
+  <rect x="250" y="200" width="28" height="55" rx="14" fill="#6b5344" stroke="#1a1a1a" stroke-width="4"/>
+
+  <!-- FRONT RIGHT LEG -->
+  <rect x="295" y="205" width="28" height="50" rx="14" fill="#5a4a39" stroke="#1a1a1a" stroke-width="4"/>
+
+  <!-- PAW PADS -->
+  <ellipse cx="264" cy="258" rx="13" ry="10" fill="#a89080" stroke="#1a1a1a" stroke-width="2"/>
+  <ellipse cx="309" cy="260" rx="13" ry="10" fill="#b8a898" stroke="#1a1a1a" stroke-width="2"/>
+
+  <!-- MOUTH LINE -->
+  <path d="M 340 175 Q 348 182 358 180" stroke="#1a1a1a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>
